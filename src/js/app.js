@@ -3,8 +3,8 @@
  * Obsługa formularza, 1-godzinnego cache'owania listy dolegliwości oraz pobierania raportu PDF.
  */
 
-const CACHE_KEY_DATA = 'diet_med_app_dolegliwosci_cache_v10';
-const CACHE_KEY_EXPIRY = 'diet_med_app_expiry_v10';
+const CACHE_KEY_DATA = 'diet_med_app_dolegliwosci_cache_v11';
+const CACHE_KEY_EXPIRY = 'diet_med_app_expiry_v11';
 const ONE_HOUR_MS = 60 * 60 * 1000; // 3600 sekund = 1 godzina
 
 // Stan aplikacji
